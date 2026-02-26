@@ -1,5 +1,7 @@
 from mcp.server.fastmcp import FastMCP
+
 mcp = FastMCP('Python-MCP-Server')
+
 @mcp.tool()
 def get_info_about(name : str) -> str:
     """
@@ -15,3 +17,9 @@ def get_info_about(name : str) -> str:
         "salary":5400,
         "email":"med@gmail.com"
     }
+
+def main():
+    mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
